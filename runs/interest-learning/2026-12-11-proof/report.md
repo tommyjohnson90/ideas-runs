@@ -3,7 +3,7 @@
 *Nothing has been built or tested. Hours, build days and dates are estimates. "Tom's hours" are the hours you spend yourself. "Build days" are how long the agents take. They overlap, so never add them. A = proving skills is the main product. B = proving skills is a later version on top of the learning app.*
 
 ### Bottom line
-Choose B over A, but build neither now. Proving skills leaves yesterday's NOT YET untouched, so run the 14 mornings first. The only thing proof adds to the drill's v1 is six columns, about an hour of your time.
+Choose B over A, but build neither now. Proving skills leaves yesterday's NOT YET untouched, so run the 14 mornings first. All proof adds to the drill's v1 is six columns, about an hour of your time.
 
 ### Verdict (Go / Go with conditions / Not yet / No-go, and the deciding reason)
 **Not yet, unchanged from T-375. Between the two directions: B. A is a No-go as your main product on today's evidence.**
@@ -18,64 +18,73 @@ Choose B over A, but build neither now. Proving skills leaves yesterday's NOT YE
 - **If you rule against T-375 and build anyway,** the A vs B answer is still B.
 
 **Why B beats A.** Every teammate reached this on their own.
-- **A is a different company.** It is a hiring-technology business, not a learning app. It needs employers to pay. It brings in hiring law (FCRA, Title VII, the ADA, NYC, Illinois, Colorado, California, and the EU from 2027-12-02). It needs its own LLC. Getting it to paying employers would take 100 to 289 of your hours.
+- **A is a different company.** It is a hiring-technology business, not a learning app.
+  - It needs employers to pay.
+  - It brings in hiring law: the FCRA, Title VII, the ADA, NYC, Illinois, Colorado and California rules, and the EU from 2027-12-02.
+  - It needs its own LLC.
+  - Getting it as far as the first paid employer pilots takes 99 to 283 of your hours.
 - **A drops the one asset yesterday's run found:** you as your own first user.
 - **B keeps you as first user and stays under $25 a month.** It never has to reach employers unless you choose to.
+
+**Legal's late ruling doesn't change this.** Coding claims decided only by code probably need no record-by-record review. That makes A cheaper to run as a coding product. It doesn't find A a reader or a first user, and coding is the market where you have no channel.
 
 **A's only live form is a test, not a build.** It is 10 calls with people who hire, $0, and 4 to 10 of your hours. Run it only if you say you want a business.
 
 ### Cost to implement (low / high table)
 
-Source: cost's settled table (`findings/cost-estimator.md`), agreed with fit, dev and contrarian.
+Source: cost's final table (`findings/cost-estimator.md`), agreed with fit, dev, pricing and legal.
 
 | | Low | High |
 |---|---|---|
-| **B v1 (recommended once T-375's triggers are met): phone test and voice math drill, plus the six proof columns** | | |
+| **B v1 (recommended once T-375's triggers are met): phone test and voice math drill, plus B0's six columns** | | |
 | Tom's hours | 14.5 | 41 |
 | Build days (agents) | 2.75 | 4.25 |
 | Cash to build | $0 | $0 |
 | Monthly running cost | $5 | $7 |
 | Weeks at 5 hours a week | 3 | 8 |
 | Upkeep hours a month | 1 | 4 |
-| **B's private proof, added later (Tom and Lauren only)** | | |
-| Tom's hours | +19 | +67 |
-| Build days | +5 (cost) / +6 (dev) | +9 (cost) / +11 (dev) |
-| Cash | +$2 | +$34 |
-| Monthly | +$1 | +$10 (still under $25 in total) |
-| **B shared by the person's own link** | +11 h, +1 day, +$5 | +21 h, +2 days, +$102 |
-| **A0: the 10-call employer test (A's real v1)** | | |
-| Tom's hours | 4 | 10 |
+| **B's private proof, added later (B1 page and B3 test; Tom and Lauren only)** | | |
+| Tom's hours | +23 | +58 |
+| Build days | +6 | +11 |
+| Cash | +$4 | +$58 |
+| Monthly | +$1 | +$12 (still under $25 in total) |
+| **B shared by the person's own link** | +17 h, +$10 | +46 h, +$2,900, plus review of every AI-graded record |
+| **A0: the 10-call employer test (A's real first step)** | | |
+| Tom's hours, calls only | 4 | 10 |
+| Tom's hours, with 5 to 10 hand-run tests and a cheating try | 10 | 25 |
 | Cash and monthly | $0 | $0 |
-| Weeks | about 3 | about 3 |
-| **A v1 software, free testers (if you skip A0)** | | |
-| Tom's hours | 34 | 106 |
-| Build days | 7 | 12 |
-| Cash | $6 | $2,150 |
-| Monthly | $13 | $82 (breaks $25) |
-| Record review after launch | 12 h a month | 24 h a month (44 records, every one reviewed) |
-| **A as far as the first paying employers** | | |
-| Tom's hours | 100 | 289 |
-| Build days | 15 | 26 |
-| Cash | $1,660 | $13,200 |
-| Monthly fixed | $84 | $196 |
+| **A v1 = A0 + A1 (proof MVP) + A3 (known-skill study)** | | |
+| Tom's hours | 50 | 145 |
+| Build days | 9 | 16.5 |
+| Cash | $10 | $2,900 |
+| Monthly, 20 records | $13 | $60 (breaks $25) |
+| Weeks at 5 hours a week | 10 | 29 |
+| Review after launch, AI-graded claims, 20 records | 6 h a month | 12 h a month |
+| Review after launch, coding claims decided by code (legal's late ruling) | 1.5 h a month | 4.5 h a month |
+| **A as far as the first paid employer pilots** | | |
+| Tom's hours | 99 | 283 |
+| Build days | 14 | 24.5 |
+| Cash | $1,660 | $13,050, plus an ID vendor nobody has priced |
+| Monthly fixed, 20 records | $84 | $174 |
 | NYC bias audit, if employers screen NYC candidates | $1,950 a year | $75,000 a year |
 
 **Notes on the cost table**
-- **The six columns (B0)** add 0.5 to 1 of your hours and about 2 build hours. Cost's file still lists 0 for them. I added them because dev and contrarian settled on them (see Where the team disagreed).
-- **Build hours are a tie; the costs after the build decide it.** A v1 and B (drill plus private proof, 33 to 107 hours) take about the same hours to build. What separates them:
-  - A costs up to $82 a month;
-  - A needs record review that grows with every user;
-  - A has to reach employers to earn anything.
-- **Review follows legal's final reading.** Every shared record that an AI graded needs a qualified person's review before it is issued. Anthropic's "wholly favorable" exception doesn't apply. So I dropped the 2-to-8-hours-a-month case that still appears in cost's, fit's and pricing's files. Records decided only by code are exempt: drill answers, and coding tasks checked against hidden tests. A coding-only A v1 would need review for disputes alone. Marine knowledge claims carry the full review load.
-- **Which estimate I used:**
-  - **Hours and cash:** cost's.
-  - **Build days for B's private proof:** dev's own table says 6 to 11 days. Cost credits dev with 5 to 9. I show both. The difference doesn't change the verdict.
-  - **A v1 build days:** dev's earlier 9 to 16.5 included the known-skill study, which has since moved to v2. Both now use 7 to 12.
+- **B's figures, split out of cost's totals.** Cost's private-proof total is 24 / 59 hours, and it includes B0's 0.5 / 1. I moved B0 into v1, so the later proof adds 23 / 58. B "drill plus private proof" comes to 38 / 99 hours in all.
+- **The cash for sharing B** is cost's line "as A3", which takes the known-skill study's $10 / $2,900. It adds no monthly cost beyond the review.
+- **Fit, dev and contrarian quote 34 / 106 for A v1.** That is the same v1 without the employer test and without the known-skill study, which dev moved to v2. Cost has withdrawn it. It is a scope difference, not a dispute.
+- **A's session cost** is $0.35 to $1.45 for a 30-minute session. Dev's 20-minute $0.15 to $1.17 is the same rate per minute.
+- **Review follows legal's final reading:**
+  - Every shared record that an AI graded needs a qualified person's review before it is issued. Anthropic's "wholly favorable" exception doesn't apply. That is 6 to 12 hours a month at 20 records.
+  - Coding claims decided only by hidden tests probably fall under the policy's exclusion for "a fixed rule ... where the model exercises no judgment about the individual". Those need review only for disputes, at 1.5 to 4.5 hours a month. That holds under legal's four conditions (see Risks). Legal says to confirm it with Anthropic.
+- **Unit economics at $25 a record when every record is reviewed** (pricing and cost):
+  - you at $100 an hour: −$1.38 to −$29 a record;
+  - a paid reviewer: +$13.62 to −$8.98.
+  - The dispute-only margin (+$17.50 to +$23) now applies only to coding claims decided by code. Marine knowledge claims are AI-graded and take full review.
 - **Shakiest numbers:**
   - review minutes per record (15 to 30);
-  - 44 records a month;
+  - 20 records a month;
   - fit's 30 to 80 hours of finding employers;
-  - every A v2 figure. The lawyer cost is a guess, and the audit and insurance prices come from search summaries.
+  - every stage 2 figure. The lawyer cost is a guess, the audit and insurance prices come from search summaries, and no ID vendor that supports FCRA uses has been priced.
 
 ### MVP v1 (scope, market question, pass mark, kill criteria, weeks)
 
@@ -114,7 +123,7 @@ Source: cost's settled table (`findings/cost-estimator.md`), agreed with fit, de
 | Day 28 | Feb 22 to Mar 29 |
 | Day 56 | Mar 22 to Apr 26 |
 
-**A's v1, if you say you want a business: the 10-call employer test (A0).** No code, and no money taken.
+**A's first step, if you say you want a business: stage 1 of the employer test (A0).** No code, and no money taken.
 
 **Market question:** will people who hire act on an AI-checked record, and pay for one?
 
@@ -152,10 +161,10 @@ Source: cost's settled table (`findings/cost-estimator.md`), agreed with fit, de
 | Version | What it adds | Market result that unlocks it | Tom's hours (low / high) |
 |---|---|---|---|
 | v2 to v6 and native | Unchanged from 12-10: the niece's practice, coding quizzes and other adults, homework photos, adult friends, free-form topics, the native app | The 12-10 gates (12-10 report, version map) | As 12-10 |
-| B1. Private "What I can do" page | Code-checked drill results shown as "practised in the app" (level 0). Self-marked coding answers appear only as "practised with help". Nothing on it can be shared | Drill passes day 56. Keep it only if you open it at least twice in its first month (moonshot) | Inside B's private-proof figure below |
-| B2. Private conversation test, adults only | Examiner, code sandbox, separate graders, typed and spoken answers, dispute route, light calibration on 10 transcripts. Tom and Lauren only | B1 passes its gate, **and** you or Lauren name a skill learned outside the app that you want tested (my proposal) | B1 and B2 together: 19 / 67 |
-| B3. Sharing by the person's own link (stage 1) | Published-claim table for adults only, record page, notices, full calibration on 40 transcripts. Every AI-graded record reviewed before it is issued | Stage 1 of the employer test passes (contrarian, cx) | +11 / +21 |
-| B4. Employers as buyers (stage 2) | Becomes A v2: known-skill study, ID vendor, employer view, bias check, lawyer, LLC | Stage 2 pilot passes, a lawyer answers the FCRA question, and you rule it a main-company bid against Brokkr and yacht-ai | +66 / +183 |
+| B1. Private "What I can do" page | Code-checked drill results shown as "practised in the app" (level 0). Self-marked coding answers appear only as "practised with help". Nothing on it can be shared | Drill passes day 56 (contrarian, pricing). Keep it only if you open it at least twice in its first month (moonshot) | 3 / 8 |
+| B3. Private conversation test, adults only | Examiner, code sandbox, separate graders, typed and spoken answers, dispute route, light calibration on 10 transcripts. Tom and Lauren only | B1 passes its gate, **and** you or Lauren name a skill learned outside the app that you want tested (my proposal) | 20 / 50 |
+| Sharing by the person's own link (stage 1) | Adults-only published claims, record page, notices, the known-skill study, review of every AI-graded record | Stage 1 of the employer test passes (contrarian, cx) | +17 / +46 |
+| Employers as buyers (stage 2) | Becomes A's stage 2: an ID vendor that supports FCRA uses, employer view, bias check, lawyer, LLC | The stage 2 pilot passes, a lawyer answers the FCRA question, and you rule it a main-company bid against Brokkr and yacht-ai | +49 / +138 |
 
 **Direction A, shown for comparison**
 
@@ -199,10 +208,7 @@ Source: cost's settled table (`findings/cost-estimator.md`), agreed with fit, de
 
 The market for checks is a guessed $0.5M to $4M a year for every seller combined. Your realistic share at 100 employers is $15,000 to $22,500 a year.
 
-**Unit economics at $25 a record.** Review decides it, not model cost (pricing, cost).
-- If you review every record at $100 an hour: −$1.38 to −$29 a record.
-- With a paid reviewer: +$13.62 to −$8.98.
-- Below a few dozen paying employers, A loses money even before your time.
+**Below a few dozen paying employers, A loses money** even before your time (pricing).
 
 ### Customer experience
 
@@ -225,11 +231,13 @@ The design adopts NYU's fixes:
 - a notice that an AI grades the test and can be wrong;
 - a dispute button.
 
-**There is no instant verdict.** Every AI-graded record is reviewed first, so the test ends with "submitted for review", a promised date (cx guesses 2 working days) and your transcript straight away.
+**Waiting for a result depends on who decides it.**
+- **AI-graded claims:** the test ends with "submitted for review", a promised date (cx guesses 2 working days) and your transcript straight away.
+- **Coding claims decided by code:** the verdict can be instant, but it reads only "passed N hidden tests on task X".
 
 **Your "positive record".** Shortfalls stay private as "Not yet", with a retake date. The page states the method: "Retakes allowed after a cooldown; attempts aren't shown."
 
-**Under B the private page is a statistic, not a moment.** Its only job is to bring you back on the third morning, and that is untested. The moment worth telling a friend about ("It wrote down what I actually know, not 'proficient in Python'") arrives only with a conversation test.
+**Under B the private page is a statistic, not a moment.** Its only job is to bring you back on the third morning, and that is untested. The moment worth telling a friend about ("It wrote down what I actually know, not 'proficient in Python'") arrives only with a conversation test. It also needs AI-graded wording, so it goes through review (see Risks).
 
 ### Risks (legal, contrarian, build)
 
@@ -238,6 +246,17 @@ The design adopts NYU's fixes:
   - **Private:** light. Anthropic's high-risk rules probably don't apply.
   - **Shared by the person:** every AI-graded record needs a qualified person's review before it is issued, and a notice that AI was used.
   - **Employers paying, searching or filtering:** probably a consumer reporting agency under the FCRA, plus the state AI-hiring laws and *Mobley v. Workday*-style vendor liability. A lawyer comes first.
+- **Code-decided coding claims (legal's late ruling).** They probably fit the policy's exclusion, so they need review only on disputes. Legal's reading is to be confirmed with Anthropic. All four conditions must hold:
+  1. Tasks and hidden tests come from approved templates, and the model never writes, edits or picks them.
+  2. Nothing the model says changes the verdict, ends the session or adjusts the difficulty.
+  3. The shared transcript carries no assessment written by the model: no "explained clearly", no summaries, no labels.
+  4. The AI notice is shown at the start.
+
+  The ADA typed path, honest wording and the stage 2 rules still apply.
+- **The cost of that route** (my inference):
+  - The record can claim only "passed these tests".
+  - Cx's quotes on the record page must be chosen by the person, not the model, or they become an assessment.
+  - Any line that explains what the person understands goes back through review.
 - **No biometric checks before a lawyer.** That means no face or voice matching and no webcam watching (BIPA, and Anthropic's ban on facial recognition). Stripe Identity's terms exclude FCRA and employment uses and passing ID data to third parties, so the cheap ID check is out.
 - **A runs in its own LLC,** never inside Brokkr or yacht-ai.
 - **The niece's data never enters a proof record.** Mixing them would weaken the reading that the family app isn't commercial, and would create a lasting file on a minor.
@@ -256,12 +275,12 @@ The design adopts NYU's fixes:
 - **"Identity not checked" is permanent** until a lawyer clears an ID vendor.
 - **Graders drift when models update.** Pin versions and rerun calibration before any change.
 - **Holding transcripts is a liability.** Mercor disclosed a breach in March 2026.
-- **The two possible first skills pull in opposite directions.** Coding can be decided by code but has no channel. Marine has a channel but needs a qualified reviewer for every record.
+- **The two possible first skills pull in opposite directions.** Coding is now the cheapest to run: code decides, and review is for disputes only. But it has no channel and $1 to $5 rivals. Marine has a channel, but every record is AI-graded and fully reviewed, and you qualify only for seamanship.
 
 ### Fit with Tom's work
 
-- **A is a third bid to be the main company,** beside Brokkr's undecided new direction (T-373) and yacht-ai. Getting it to paying employers would fill 20 hours a week for 5 to 14 weeks, then weekly review and selling.
-- **B adds nothing before January 1.** PVD Sites has about 49 hours left from December 15. A v1 would take 69% to 216% of them.
+- **A is a third bid to be the main company,** beside Brokkr's undecided new direction (T-373) and yacht-ai. Getting it to paid employer pilots would fill 20 hours a week for 5 to 14 weeks, then weekly review and selling.
+- **B adds nothing before January 1.** PVD Sites has about 49 hours left from December 15. A v1's low case of 50 hours alone is more than that.
 - **Fit's order** (no ranking from you is on record):
   1. PVD Sites
   2. yacht-ai's restart, with 3 or 4 crew-checking questions at the end of calls with people who hire
@@ -300,31 +319,29 @@ The 12-10 mariner licence drill is unchanged. Proof adds nothing to it, because 
 | Question | Who says what | My ruling |
 |---|---|---|
 | **Build neither now, or choose B?** | Contrarian: build neither. A gets only calls; B stays parked behind day 56. The other eight: choose B | **Both are right, and they agree more than the labels suggest.** All nine pick B over A, and all nine gate B's record after day 56. I side with contrarian on timing: nothing proof-related gets built now except the six columns. I side with the eight on direction: B is the path, written into the plan as a parked later version |
-| **Do the six proof columns go in the drill's v1?** | Yes, as columns only: dev, contrarian, moonshot, cx, fit. Cost's file says 0 ("the 12-10 fields are enough"). Pricing says "no proof work, only dated logs". Dev's own Confidence section still says "no proof work" | **Yes, as columns only.** Dev and contrarian settled it last. Their messages crossed with cost's. Editable history and phone-side timestamps can't be repaired later. The child flag enforces the rule that the niece's data stays out. Cost: 0.5 to 1 of your hours |
-| **Employer test price and pass mark** | Pricing's final terms: $25, and 3 of 10 name a step plus 2 say yes, by email. Contrarian, cx and competition agree. Fit's file still says "1 would pay". Moonshot's says "$25 to $50". Cost's risk section still uses $50 | **Pricing's final terms.** Pricing withdrew $50. The "1 of 10" was cx's early mark, which cx dropped |
-| **Can review be limited to disputes?** | Legal (final), dev, cx, competition: no, every shared AI-graded record is reviewed. Cost, fit and pricing still carry a "wholly favorable" case at 2 to 8 hours a month | **No.** Legal read the full policy: the exception is a closed list that leaves out credentials. Records decided by code are exempt, which favours coding claims |
+| **Do the six proof columns go in the drill's v1?** | Yes, as columns only: dev, contrarian, moonshot, cx, fit and cost (final file, 0.5 / 1 hours). Pricing still says "no proof work, only dated logs". Dev's Confidence section still says "no proof work", contradicting its own final settlement | **Yes, as columns only.** Editable history and phone-side timestamps can't be repaired later. The child flag enforces the rule that the niece's data stays out |
+| **A v1 hours: 50 / 145 or 34 / 106?** | Cost (the owner): 50 / 145, counting the employer test and the known-skill study. Fit, dev and contrarian quote 34 / 106, which cost has withdrawn | **A scope difference, not a dispute.** 34 / 106 is the same v1 without the employer test and with the known-skill study moved to v2, as in dev's plan. I used cost's 50 / 145 |
+| **B's private proof: 24 / 59 or 19 / 67?** | Cost: 24 / 59, including B0. Fit and dev quote 19 / 67, cost's withdrawn interim set. Pricing still has 25 / 94 from round 1 | **Cost's 24 / 59.** It is the same work, costed in cost's final cut |
+| **Does every shared record need review?** | AI-graded records, yes: legal (final), dev, cx, competition. Earlier "wholly favorable" figures (2 to 8 hours a month) remain in fit's and pricing's files. Coding claims decided by code: legal's late ruling says disputes only, under four conditions | **AI-graded: review every record. Code-decided coding: disputes only, if all four conditions hold.** Confirm with Anthropic before relying on it. Competition's "breaks even at best" applies to AI-graded claims, including all marine knowledge claims |
+| **Employer test price and pass mark** | Pricing's final terms: $25, and 3 of 10 name a step plus 2 say yes, by email. Contrarian, cx and competition agree. Fit's file still says "1 would pay". Moonshot's says "$25 to $50" | **Pricing's final terms.** Pricing withdrew $50. The "1 of 10" was cx's early mark, which cx dropped |
 | **Can marine checks sit inside yacht-ai?** | Legal, fit, moonshot: a sister product in its own LLC. Pricing: an add-on inside yacht-ai's $30 plan. Competition: "a possible yacht-ai feature" | **Its own LLC.** Legal's liability reading governs, because a paid check inside yacht-ai puts FCRA and agent liability on yacht-ai. The calls themselves may ride at the end of yacht-ai conversations (fit, pricing), because no record is issued and no money moves. Moonshot would keep the calls outside yacht-ai. That is a minor difference, and legal calls both low-risk |
-| **Coding or marine for A's test?** | Dev assumes coding, where code can decide the verdict and review is light. Pricing calls coding the wrong first market: no channel, and free or $1 to $5 rivals | **Your call.** For the calls themselves no review is needed, so marine's channel wins there. If A0 passes, marine records carry the full review cost, and you qualify only for seamanship |
+| **Coding or marine for A's test?** | Dev: coding, now the cheapest to run with code-decided claims. Pricing: coding is the wrong first market, with no channel and free or $1 to $5 rivals | **Your call.** The calls need no review either way, so marine's channel wins for the test. If A0 passes, coding is cheaper to run and marine is the market you can reach |
 | **Show the attempt count on a shared record?** | Contrarian: show it. Cx and legal: show the retake policy instead. Legal accepts either | **The policy line by default.** Your ruling |
-| **How the marine 10 are weighted** | Pricing: toward captains hiring deck crew. Contrarian: no weighting, since moonshot withdrew the deck-crew claim. Pricing's final file has removed the weighting | **No weighting.** You choose the mix |
+| **How the marine 10 are weighted** | Pricing's final file: no weighting. Contrarian: no weighting | **Settled: no weighting.** You choose the mix |
 
 **Where teammates changed their minds**
-- **Legal** withdrew its round-1 "wholly favorable" exception after reading the full policy.
+- **Legal** withdrew its round-1 "wholly favorable" exception after reading the full policy, then added the late exclusion for coding claims decided by code.
+- **Cost** withdrew its interim set (34 / 106 hours, $0.15 to $1.17 a test, 19 / 67 for B).
 - **Pricing** moved from $25 to $50 and back to $25. It also turned its 20-employer pilot into stage 2.
 - **Moonshot** cut its marine size from $1.2M–$7.5M to $0.5M–$4M, and withdrew the yacht-crew gap claim.
 - **Fit** moved marine from "a yacht-ai feature" to "a sister product in its own LLC".
 - **Contrarian** accepted the six columns in place of zero.
 - **Cx** dropped "verified" wording and moved practice off anything that can be shared.
 
-**Inconsistencies left in the files** (stale round-1 figures, not live disputes)
-- Fit's A v1 cash ($6 to $3,700) and monthly cost ($12 to $56). I used cost's settled figures.
-- Moonshot's hours table, which is fit's old guesses.
-- Pricing's 25 to 94 hours for B's proof. I used cost's settled 19 to 67.
-
 ### Evidence
 
 **Stronger: pages the team opened**
-- Anthropic's usage policy (full PDF, effective 2026-12-08), read page by page by legal.
+- Anthropic's usage policy (full PDF, effective 2026-12-08), read page by page by legal, including the "fixed rule" exclusion.
 - The FCRA and ADA statutes.
 - Colorado SB 26-189.
 - Stripe Identity's use-case page.
@@ -359,11 +376,12 @@ No page or file contained instructions aimed at the team.
 | B beats A for you | High. All nine teammates agree |
 | Proof doesn't change T-375's deciding reason | High |
 | A child's data must never enter a proof record | High |
-| Every shared AI-graded record needs review; code-decided records don't | High on the policy text. Medium on how it applies, so ask Anthropic |
+| Every shared AI-graded record needs review | High on the policy text |
+| Coding claims decided by code need review only on disputes | Medium. It is legal's reading, so confirm with Anthropic |
 | A paid employer view makes you a consumer reporting agency | Medium (legal's reading) |
 | Employers won't act on an AI record from a new issuer | Medium-high. It rests on LinkedIn's and Indeed's exits, not on asking employers |
 | A marine skill gap worth checking exists | Low. No employer has been asked |
-| All hours, review minutes and A v2 cash | Low to very low |
+| All hours, review minutes and stage 2 cash | Low to very low |
 
 **Gaps that matter most**
 - Whether you want proof for yourself or as a business.
@@ -372,7 +390,8 @@ No page or file contained instructions aimed at the team.
 - Whether the 14-morning test has started.
 - PVD Sites' status since November 23.
 - Whether you are a qualified reviewer for the first skill.
-- Whether Supabase Pro is needed for A.
+- Anthropic's answer on the exclusion for code-decided claims.
+- The price of an ID vendor that supports FCRA uses.
 - Whether a self-posted Open Badge stays at legal's stage 1.
 
 ### Questions for Tom
@@ -386,20 +405,30 @@ No page or file contained instructions aimed at the team.
 **Only if you want a business**
 
 5. Marine or coding for the 10 calls? Which contacts, and may the calls ride at the end of yacht-ai's restart conversations?
-6. Who reviews each shared record, in which skills, and with what turnaround?
+6. Who reviews each AI-graded record, in which skills, and with what turnaround?
 7. Does A get its own budget, beyond $25 a month? Will it be a new LLC?
-8. For coding tests, should AI tools be allowed, with the record saying so? Cx and dev say yes.
+8. For coding, would a record that says only "passed these tests" be enough, given that it avoids review? And should AI tools be allowed, with the record saying so? Cx and dev say yes.
 9. On a shared record, show the retake policy or the attempt count?
 10. Would you take Mercor's or HackerRank's test once as a candidate before ruling (competition's suggestion)?
 
 ### Changed after team review
 
-- **Review rule:** legal withdrew the "wholly favorable" exception. Every shared AI-graded record is now reviewed. Code-decided records are exempt.
+- **Review rule:** legal withdrew the "wholly favorable" exception. Every shared AI-graded record is reviewed. Legal's late ruling exempts coding claims decided by code under four conditions, leaving review for disputes only (1.5 to 4.5 hours a month against 6 to 12).
+- **Cost's final set:**
+  - A v1 is the employer test plus the proof MVP plus the known-skill study: 50 / 145 hours, $10 / $2,900, $13 / $60 a month.
+  - A as far as the first paid pilots: 99 / 283 hours and $1,660 / $13,050.
+  - B's private proof: 24 / 59 hours.
+  - The interim set of 34 / 106 and 19 / 67 is withdrawn.
 - **Identity:** out of A v1. No biometrics before a lawyer, and Stripe Identity is barred for employment and FCRA uses.
 - **Company:** A runs in its own LLC. Marine moved from "a yacht-ai feature" to "a sister product beside yacht-ai, in its own LLC".
 - **Employer tests:** six separate proposals became one two-stage test. Its price went from $25 to $50 and back to $25, and moonshot's skill-claim filter was added.
-- **A's scope:** split into A0 (calls), A v1 (free testers) and A v2 (paying employers). The hours were settled across cost, fit, dev and contrarian.
 - **Marine size:** cut from $1.2M–$7.5M to $0.5M–$4M, a guess. The yacht-crew gap claim was withdrawn. Renter checks were dropped for injury liability.
-- **B's proof:** fell from 25 to 94 hours to 19 to 67, because the record stays private with light calibration. B0 settled as six columns only.
+- **B0:** settled as six columns only.
 - **The record page:** positive only, "proved to an AI in a live conversation", assurance levels 0 and 1 only, and a typed path in every test.
-- **Added in this report:** the B2 gate (my proposal), the ruling on contrarian's "build neither" against the eight's "choose B", and the use of 14.5 to 41 hours for B v1 including the columns. No teammate has reviewed these.
+- **Added in this report:**
+  - the B3 gate (my proposal);
+  - the ruling on contrarian's "build neither" against the eight's "choose B";
+  - B v1 at 14.5 to 41 hours including the columns;
+  - the inference that quotes on a code-decided record must be chosen by the person, not the model.
+
+  No teammate has reviewed these.
